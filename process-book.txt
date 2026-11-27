@@ -1,0 +1,5 @@
+Date of entry: 26/11/2026
+What I’ve worked on: Asessing what projects could be optimal, I'm quite interested in anthropogenic intervention and impact on the environment and farming practices. I originally looked into larger natural phenomenon such as El Nino and PDO. Then I looked into Dam construction and fish population, however to be honest it was not extremely interesting. Hence settled on irrigation and weather in the EU.
+What problems I encountered: One of the main issues was finding suitable data, that I both find interesting and I think is plausible.
+What I learned: That it's much more time consuming when I actually have to find the datasets myself :D.
+Which resources did I use:

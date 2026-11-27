@@ -1,0 +1,20 @@
+More pesticide, more wheat? Farming inputs and yields in Europe
+
+Research question
+Which combination of pesticide use, fertiliser use, irrigation and weather is linked to the highest wheat yields in EU countries since 2000, and at what point does adding more fertilisers or irrigation inputs stop increasing yield?
+
+Idea
+EU countries farm differently, some countries use a lot of pesticide and fertiliser, others farm extensively or organically. I compare 27 countries from 2000 to 2023. The data are country averages, so the results show links and cannot prove causes, however a comparrison of general farming practices in combination with weather condition could be quite interesting.
+
+Data
+1. FAOSTAT (UN Food and Agriculture Organization): wheat yields, pesticide and fertiliser use, and irrigated area (CSV).
+2. Eurostat API: share of farmland that is organic (JSON).
+3. Open-Meteo API: daily rainfall, sunshine hours and temperature per country (JSON).
+
+Method
+I write a cleaning function per source, match country names across sources and merge everything into one table.
+
+New to learn
+- My own Python functions inside pandas, was covered during Module 7, however we did not use it that much, in the course, something that I want to learn significantly more.
+- Clustering: let the computer group countries that farm alike. Also finding an optimal mix of weather + fertilizer would be quite exciting, Scikit could be an option, however more research required.
+- Interactive map: a plotly map of Europe with a year slider.
