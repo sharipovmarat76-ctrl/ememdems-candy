@@ -3,3 +3,4 @@ What I’ve worked on: Asessing what projects could be optimal, I'm quite intere
 What problems I encountered: One of the main issues was finding suitable data, that I both find interesting and I think is plausible.
 What I learned: That it's much more time consuming when I actually have to find the datasets myself :D.
 Which resources did I use:
+.
