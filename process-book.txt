@@ -4,3 +4,8 @@ What problems I encountered: One of the main issues was finding suitable data, t
 What I learned: That it's much more time consuming when I actually have to find the datasets myself :D.
 Which resources did I use:
 .
+Date of entry: 29/11/2026
+What I’ve worked on: Changed my data sources to ease the analysis slightly. Figuring out the actual way of how I want to construct this and turn this into something a bit more viable, how I want the data to be fed and visualised. What I settled on in the end was first taking and merging FAOSTAT farming data with World Bank climate data into one table, and using it to train a model that predicts wheat yields. The final product is an interactive map of Europe where sliders for fertiliser, pesticide and organic share show how each country's yield would change.
+What problems I encountered: Figuring out the way that I want to structure the final deliverable. I settled on a heatmap of Europe, with 5 adjustable sliders amount of: (nitrogen, phosphate, potash, pesticide and organic share) and a switch for normal, dry or wet weather. With colours predicting the approximate wheat yield. For the weather I will take the average from World Bank, and from there determine 3 types of weather.
+What I learned: Originally intended to use a linear function, however currently exploring Scikit learn as an option, as this would allow me to create an 'optimal mix of weather, fetiliser and pesticide'
+Which resources did I use: FAOSTAT bulk downloads, the World Bank Climate Change Knowledge Portal.
