@@ -9,3 +9,23 @@ What I’ve worked on: Changed my data sources to ease the analysis slightly. Fi
 What problems I encountered: Figuring out the way that I want to structure the final deliverable. I settled on a heatmap of Europe, with 5 adjustable sliders amount of: (nitrogen, phosphate, potash, pesticide and organic share) and a switch for normal, dry or wet weather. With colours predicting the approximate wheat yield. For the weather I will take the average from World Bank, and from there determine 3 types of weather.
 What I learned: Originally intended to use a linear function, however currently exploring Scikit learn as an option, as this would allow me to create an 'optimal mix of weather, fetiliser and pesticide'
 Which resources did I use: FAOSTAT bulk downloads, the World Bank Climate Change Knowledge Portal.
+
+Date of entry: 30/11/2026
+What I’ve worked on: Went to class and discussed my research proposal.
+What problems I encountered: The main thing pointed out was that the scale of the project was quite massive given the sheer size of the data and the desired type of visualisation. Hence the things settled on for now was to focus on the Scikit and training up the model, followed up by a simple slider.
+
+Something like this:
+Country: y
+
+Nitrogen [======|----]
+Phosphate [==|--------]
+Potash [==|--------]
+Pesticide [==|--------]
+Organic share [|----------]
+
+Predicted wheat yield (kg/ha) = x
+
+For the proof of concept focus on one or two variables such as Nitrogen and Phosphate, in a smaller set of countries, so I can debug at a quicker rate.
+
+What I learned: That it's important to concretely define what is the exact final output in advance, and define the workflow to ensure that everything is realisit.
+Which resources did I use: FAOSTAT bulk downloads, the World Bank Climate Change Knowledge Portal.
