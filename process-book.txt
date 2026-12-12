@@ -47,4 +47,9 @@ Which resources did I use: Youtube, watched quite many tutorials and guides, the
 Date of entry: 8/12/2026
 What I’ve worked on: Submitted my proof of concept, after the discussion the general consensus was that multiple things haveto be done. 1) Separate my cleaning workbook and my model workbook, as otherwise my Jupyter notebook gets too long and clunky, therefore difficult to read. 2) Focus more on model testing and optimising, how do I approach my train/test split, how the model is trained, what if I just train one model per country, will the results improve et cetera.
 What problems I encountered: Training the models was quite difficult, and still not the clearest for me in terms of understanding.
-Which resources did I use:
+Which resources did I use: Datacamp primarily, when I faced issues stackoverflow or Claude depending on whether an explanation was present.
+
+Date of entry: 12/12/2026
+What I’ve worked on: Revised and wrote out what else is there to implement such as the fact that I will likely rework my function for the data cleaning block as it's extremely repetitive. However I think the likely approach is that I will make a 2/3 reusable functions for similar data types, however will only be done after the rest of the analysis is completed as this is quite secondary. Also I will add a SHAP values (Shapley Additive Explanations) to provide clearer explanation to my model.
+What problems I encountered:
+Which resources did I use: Datacamp primarily, when I faced issues stackoverflow or Claude depending on whether an explanation was present.
