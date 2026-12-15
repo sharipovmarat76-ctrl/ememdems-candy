@@ -1,4 +1,4 @@
-country,iso3,year,nitrogen,phosphate,potash,pesticide,irrigated,organic,rain,temp,hot_days,dry_spell,wheat_yield
+country,iso3,year,nitrogen,phosphate,potash,pesticide,irrigated,organic,rain,temperature,hot_days,dry_spell,wheat_yield
 Albania,ALB,1990,104.4,36.22,4.26,0.17,60.09,,310.46,16.81,0.0,27.05,3019.7
 Albania,ALB,1991,31.72,10.95,1.85,0.17,56.19,,524.5799999999999,15.485,0.0,23.78,2069.8
 Albania,ALB,1992,21.05,12.38,0.0,0.17,52.35,,401.14000000000004,16.335,0.0,29.91,2438.8

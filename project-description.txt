@@ -1,0 +1,46 @@
+Rationale and background
+
+Originally, I began with the core theme of how climate, anthropogenic intervention shaped some given variable, originally settling for observing the El Niño and its consequent impact on salmon migrations in the USA, however after the project did not indicate itself as fruitful, I transitioned to the one outlined below.
+For me the core interest in the project arose on the basis of my background and interest in the environment and sustainable farming practices. The original concept was to be a heatmap showcasing the approximate yield per country within the EU. However as I was proceeding with the project, the area of machine learning became significantly more interesting, hence, based on that I decided to focus more on the training, model selection and hypertuning the parameters of the model to tailor them to the dataset.
+
+However, based on this selection, a significant chunk of time went into actually comprehending how the models function, rather than just training them endlessly, which really helped me understand not only why I wanted to use tree-based models, but also their limitations, and how to tackle those given limitations.
+
+
+Research question
+
+Which combination of farming inputs and weather is linked to the highest wheat yields, and at what point does adding more fertiliser or pesticide stop increasing the harvest?
+
+
+What the project is about
+
+I put farming inputs and weather into one table, with one row per country per year, and let a model learn which mix correlated with a high wheat yield. The final product is an interactive tool where you pick a country, set sliders for nitrogen, phosphate, potash, pesticide and organic share, and the model returns the predicted wheat yield in kg/ha.
+
+
+Data
+
+FAOSTAT, the UN's food and agriculture database, provided all the agriculture-related data (crops, fertiliser, pesticides and land use). From these I took the wheat yield, the use of nitrogen, phosphate, potash and pesticides (all in kg per hectare of cropland) and the share of agricultural land under organic farming.
+
+The World Bank Climate Change Knowledge Portal gave the weather as four JSON files from its API: monthly rainfall and temperature, and per year the number of hot days above 30 °C and the longest dry spell. For rain I took the total over March to July, which I assumed is the main growing window for European winter wheat. For temperature I took the average of May and June, since that is when the flowering period for wheat tends to take place.
+
+I used 39 countries: the EU plus the UK, Norway, Switzerland, the Balkans, Ukraine, Belarus, Moldova and Turkey. I went wider than the EU to have more data to feed the models and provide additional scoping to the research.
+
+
+Models and results
+
+I compared five models with scikit-learn (dummy, linear regression, decision tree, random forest and gradient boosting), trained on 1990 to 2016 and tested on 2017 to 2022. I then tuned the hyperparameters of the three tree models using nested for loops. Gradient boosting came out best, with an R2 of 0.76.
+
+Using SHAP I analysed which factors were the strongest: nitrogen mattered by far the most, followed by temperature and pesticide. Finally, I turned the best model into an adjustable slider, where you pick a country, change the farming inputs and get the predicted wheat yield.
+
+
+What was new for me
+
+The modules did not cover scikit-learn, SHAP or ipywidgets. I learned scikit-learn through YouTube tutorials and DataCamp, found SHAP through DataCamp and built the slider from the ipywidgets guide. In general the most enticing part was understanding the functionality of the machine learning models as it was a completely new process for me. Originally I only wanted to use simpler functions, partially, and I ended up comparing five models and actually understanding why some of them did better than others.
+
+Besides the new things, I also got to use, revise and refine a lot of my knowledge from the previous modules. Functions and pandas came back in pretty much every step, and even the scraper module turned out useful, since I used the same principle of building up a list row by row to turn the weather files into a table. It was nice to see all of it come together in one project of my own, instead of in separate exercises.
+
+Overall I had a lot of fun with it, and the machine learning ended up being the part I enjoyed the most.
+
+
+Limitations
+
+Fertiliser and pesticide use was per hectare of all cropland, so I did not know how much went on the wheat fields, and the weather was one average for a whole country.

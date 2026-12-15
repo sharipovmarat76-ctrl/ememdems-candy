@@ -1,1 +1,8 @@
-data/data_raw/
+# the unzipped FAOSTAT files are too big for GitHub, the zipped ones are in the repository
+data/data_raw/crops/*.csv
+data/data_raw/fertiliser/*.csv
+data/data_raw/pesticides/*.csv
+data/data_raw/landuse/*.csv
+data/data_raw/nutrient_budget/
+.ipynb_checkpoints/
+.DS_Store
