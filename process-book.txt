@@ -55,6 +55,12 @@ What problems I encountered:
 Which resources did I use: Datacamp primarily, when I faced issues stackoverflow or Claude depending on whether an explanation was present.
 
 Date of entry: 13/12/2026
-What I’ve worked on: Hypertuned the model parameters by using nested for loops, added basic visualisation and made the slider
-What problems I encountered:
-Which resources did I use: Datacamp primarily, when I faced issues stackoverflow or Claude depending on whether an explanation was present.
+What I’ve worked on: Hypertuned the model parameters by using nested for loops.
+What problems I encountered: Actually finding a reasonable range, and set of potential values to train the models on was
+quite time onsuming as there is not necessarily best practice, hence I had to look through quite some amount of online resource.
+Which resources did I use: Datacamp primarily, also various online forums.
+
+Date of entry 14/12/2026
+What I’ve worked on: Finished the simple slider visualisation and double check all of the code. Tried to lean the code out a little bit, as some things I had were in fact quite redundant.
+What problems I encountered: Actually none, this step was quite simple.
+Which resources did I use: None.
